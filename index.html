@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DNA Construction LLC | General Contractor & Restoration in Memphis, TN</title>
+  <meta name="description" content="DNA Construction LLC provides trusted general contracting, bathroom remodeling, painting, siding, home additions, roofing, flooring, water & fire restoration, and drywall repair in Memphis, TN." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#071124',
+              navyLight: '#0E1C36',
+              gold: '#D4A024',
+              goldHover: '#B88614',
+              goldLight: '#FDF8EC',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hero-bg {
+      background-image: linear-gradient(135deg, rgba(7, 17, 36, 0.12) 0%, rgba(7, 17, 36, 0.08) 100%),
+        url('https://polyalpan-msk.ru/media/news/24.10.31/0x0_0x0_105.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .hero-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.10);
+      pointer-events: none;
+    }
+    .service-card:hover .service-img {
+      transform: scale(1.06);
+    }
+    .service-img {
+      transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-gold selection:text-brand-navy">
+
+  <!-- Header & Navigation -->
+  <header class="sticky top-0 z-50 bg-brand-navy/95 backdrop-blur-md border-b border-white/10 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-24">
+        <!-- Brand Logo & Name -->
+        <a href="#home" class="flex items-center gap-3.5 group">
+          <img
+            src="https://lh5.googleusercontent.com/-R0A1MwHziFI/AAAAAAAAAAI/AAAAAAAAAAA/zoDhfShOMKw/s40-c-k-mo/photo.jpg"
+            alt="DNA Construction LLC Logo"
+            class="h-16 w-16 object-cover rounded-full border-2 border-brand-gold/50 shadow-sm group-hover:scale-105 transition-transform"
+          />
+          <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-white whitespace-nowrap leading-none">
+            DNA CONSTRUCTION LLC
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center space-x-8 font-medium text-sm text-slate-200">
+          <a href="#home" class="hover:text-brand-gold transition py-2">Home</a>
+          <a href="#about" class="hover:text-brand-gold transition py-2">About Us</a>
+          <a href="#services" class="hover:text-brand-gold transition py-2">Services</a>
+          <a href="#blog" class="hover:text-brand-gold transition py-2">Blog</a>
+          <a href="#contact" class="hover:text-brand-gold transition py-2">Contact Us</a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg text-slate-200 hover:bg-white/10 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-brand-navy border-t border-white/10 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+      <a href="#home" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-brand-gold">Home</a>
+      <a href="#about" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-brand-gold">About Us</a>
+      <a href="#services" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-brand-gold">Services</a>
+      <a href="#blog" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-brand-gold">Blog</a>
+      <a href="#contact" class="mobile-link block px-3 py-2.5 rounded-lg text-base font-medium text-slate-200 hover:bg-white/10 hover:text-brand-gold">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-bg relative min-h-[75vh] flex items-center text-white overflow-hidden">
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 w-full">
+      <div class="max-w-3xl">
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-5 drop-shadow-[0_2px_10px_rgba(0,0,0,0.65)]">
+          Building, Remodeling & Restoring <span class="text-brand-gold">Memphis Homes</span> With Precision.
+        </h1>
+        <p class="text-lg sm:text-xl text-white font-medium leading-relaxed max-w-2xl drop-shadow-[0_2px_8px_rgba(0,0,0,0.75)]">
+          From custom bathroom remodels, roofing, siding, and home additions to rapid water and fire damage restoration—DNA Construction LLC delivers durable craftsmanship on time and on budget.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <!-- Image -->
+        <div class="lg:col-span-6 relative">
+          <div class="rounded-2xl overflow-hidden shadow-2xl border border-slate-200">
+            <img src="https://fh-ooe.at/assets/images/degree-programs/Wels/ARCH-Ba/imagefotos/ablauf/fhooe-wels-arch-baustellenmeeting_290512663.jpg" alt="DNA Construction LLC team at construction site" class="w-full h-[430px] object-cover" />
+          </div>
+        </div>
+
+        <!-- Text Content -->
+        <div class="lg:col-span-6">
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy tracking-tight mb-6">
+            About DNA Construction LLC
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            Based at <strong>4318 Powell Ave in Memphis, TN</strong>, <a href="https://g.page/r/CQBY3vULz4edEBM/" target="_blank" rel="noopener noreferrer" class="text-brand-navy font-bold underline decoration-brand-gold decoration-2 hover:text-brand-goldHover transition">DNA Construction LLC</a> is a full-service residential and commercial contracting company dedicated to turning property visions into structural reality. Whether you are expanding your living space with a new home addition or recovering from unexpected water or fire damage, our skilled tradesmen handle every phase under one roof.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section (All 9 Services with Pictures & Short Descriptions) -->
+  <section id="services" class="py-20 md:py-28 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy tracking-tight">
+          Our Construction & Restoration Services
+        </h2>
+      </div>
+
+      <!-- 9 Services Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- 1. General Contractor -->
+        <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all flex flex-col">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://avatars.mds.yandex.net/get-ydo/10236117/2a0000019b462349fa621acc63dd0349ca66/diploma" alt="General Contractor Services in Memphis" class="service-img w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display text-xl font-bold text-brand-navy mb-2">General Contractor</h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Complete end-to-end project coordination, permitting, structural renovations, and subcontractor oversight for residential and commercial builds across Memphis.
+            </p>
+          </div>
+        </article>
+
+        <!-- 2. Bathroom -->
+        <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all flex flex-col">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://i.pinimg.com/originals/78/f7/6b/78f76b86d1758758fc15ab76d71c71ce.png" alt="Custom Bathroom Remodeling" class="service-img w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display text-xl font-bold text-brand-navy mb-2">Bathroom Remodeling</h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Custom walk-in showers, tile work, vanities, plumbing fixtures, waterproofing, and modern lighting designed to transform outdated bathrooms into spa-like retreats.
+            </p>
+          </div>
+        </article>
+
+        <!-- 3. Painting -->
+        <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all flex flex-col">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://kip-tape.com/wp-content/uploads/Maler_Stukateurbetriebe.jpg" alt="Interior and Exterior Painting" class="service-img w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display text-xl font-bold text-brand-navy mb-2">Painting</h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Crisp interior and weather-resistant <a href="https://g.page/r/CQBY3vULz4edEBM/" target="_blank" rel="noopener noreferrer" class="text-brand-navy font-semibold underline decoration-brand-gold hover:text-brand-goldHover transition">exterior painting</a> with thorough surface prep, priming, trim detailing, and clean finishes that protect and refresh your property.
+            </p>
+          </div>
+        </article>
+
+        <!-- 4. Siding -->
+        <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all flex flex-col">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://images.ctfassets.net/79nimht05j33/7qsRnvsPqjF0RINgs4cWLp/aefd20336fbcbcc4cd55ce71ca9e2383/Siding_0919-Idea-House-Preview_money-lion_Capture-0776.0-1-scaled.jpg.optimal.jpg?w=1500&h=1125&fl=progressive&q=70&fm=jpg&bg=transparent" alt="Exterior Siding Installation and Repair" class="service-img w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display text-xl font-bold text-brand-navy mb-2">Siding</h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Durable vinyl, fiber-cement, and wood siding installation and replacement that elevates curb appeal, boosts energy efficiency, and shields your home from Tennessee weather.
+            </p>
+          </div>
+        </article>
+
+        <!-- 5. Home Addition -->
+        <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all flex flex-col">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://avatars.mds.yandex.net/get-ydo/4421910/2a0000018dfff8c55870593b1ab3084f6cf9/diploma" alt="Custom Home Additions" class="service-img w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display text-xl font-bold text-brand-navy mb-2">Home Addition</h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Seamless room additions, expanded kitchens, master suites, and sunrooms engineered to match your existing roofline, foundation, and architectural style.
+            </p>
+          </div>
+        </article>
+
+        <!-- 6. Roofing -->
+        <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all flex flex-col">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://avatars.mds.yandex.net/get-altay/16323929/2a00000197ab7bb217d7bcc057cb0be3559a/orig" alt="Roofing Installation and Storm Repair" class="service-img w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display text-xl font-bold text-brand-navy mb-2">Roofing</h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Full <a href="https://g.page/r/CQBY3vULz4edEBM/" target="_blank" rel="noopener noreferrer" class="text-brand-navy font-semibold underline decoration-brand-gold hover:text-brand-goldHover transition">roof replacements</a>, architectural shingle installations, leak diagnostics, flashing repairs, and storm-damage roof restoration built for long-term protection.
+            </p>
+          </div>
+        </article>
+
+        <!-- 7. Flooring -->
+        <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all flex flex-col">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://cdn.mos.cms.futurecdn.net/VywoTFexmbf8B7B2ewVQtB-2560-80.jpg" alt="Hardwood, Tile and LVP Flooring Installation" class="service-img w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display text-xl font-bold text-brand-navy mb-2">Flooring</h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Precision installation of hardwood, luxury vinyl plank (LVP), laminate, and porcelain tile <a href="https://g.page/r/CQBY3vULz4edEBM/" target="_blank" rel="noopener noreferrer" class="text-brand-navy font-semibold underline decoration-brand-gold hover:text-brand-goldHover transition">flooring</a> with subfloor leveling and clean baseboard transitions.
+            </p>
+          </div>
+        </article>
+
+        <!-- 8. Water and Fire Restoration -->
+        <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all flex flex-col">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://wargame-wiki.com/wp-content/uploads/2025/11/water-damage-science.jpeg" alt="Water and Fire Damage Restoration" class="service-img w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display text-xl font-bold text-brand-navy mb-2">Water and Fire Restoration</h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Rapid structural drying, smoke and soot cleanup, damaged material removal, and complete property reconstruction to restore your home safely after emergencies.
+            </p>
+          </div>
+        </article>
+
+        <!-- 9. Drywall Repair -->
+        <article class="service-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl border border-slate-200/80 transition-all flex flex-col">
+          <div class="h-52 overflow-hidden relative">
+            <img src="https://s.yimg.com/ny/api/res/1.2/qdBf6IXdOQJNu7hje2Cx8g--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD04MDA-/https://media.zenfs.com/en/motleyfool.com/97f42557ec1cb4f3d260caaffbbecb11" alt="Drywall Installation, Patching and Finishing" class="service-img w-full h-full object-cover" />
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-display text-xl font-bold text-brand-navy mb-2">Drywall Repair</h3>
+            <p class="text-slate-600 text-sm leading-relaxed flex-1">
+              Seamless hole patching, water-stained ceiling replacement, sheetrock hanging, taping, mudding, and texture matching so repaired walls look brand new.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section id="reviews" class="py-20 md:py-24 bg-brand-navy text-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="mb-14">
+        <span class="text-brand-gold font-bold text-xs uppercase tracking-widest block mb-2">Client Testimonials</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold tracking-tight">
+          Trusted by Memphis Homeowners
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+        <!-- Review 1 -->
+        <div class="bg-brand-navyLight border border-white/10 rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-brand-gold mb-4 text-lg" aria-label="5 out of 5 stars">
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <p class="text-slate-200 text-sm leading-relaxed mb-6">
+              "DNA Construction LLC completely remodeled our master bathroom and replaced damaged drywall and flooring in our hallway. Their crew showed up on time every morning, kept the dust contained, and the tile work is spotless."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-white/10">
+            <div class="w-10 h-10 rounded-full bg-brand-gold text-brand-navy font-display font-bold flex items-center justify-center">MR</div>
+            <div>
+              <p class="font-display font-bold text-sm text-white">Marcus Reynolds</p>
+              <p class="text-xs text-slate-400">East Memphis, TN &bull; Bathroom & Flooring</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-brand-navyLight border border-white/10 rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-brand-gold mb-4 text-lg" aria-label="5 out of 5 stars">
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <p class="text-slate-200 text-sm leading-relaxed mb-6">
+              "After a pipe burst upstairs, we called DNA Construction for water restoration, drywall repair, and interior painting. They responded quickly, walked us through every step, and made our living room look even better than before."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-white/10">
+            <div class="w-10 h-10 rounded-full bg-brand-gold text-brand-navy font-display font-bold flex items-center justify-center">ST</div>
+            <div>
+              <p class="font-display font-bold text-sm text-white">Simone Thompson</p>
+              <p class="text-xs text-slate-400">Memphis, TN &bull; Water Restoration & Painting</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-brand-navyLight border border-white/10 rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-1 text-brand-gold mb-4 text-lg" aria-label="5 out of 5 stars">
+              &#9733;&#9733;&#9733;&#9733;&#9733;
+            </div>
+            <p class="text-slate-200 text-sm leading-relaxed mb-6">
+              "We hired DNA Construction LLC for a new roof, siding upgrade, and a back room addition. Having one reliable general contractor handle everything saved us so much stress. Fair pricing and top-notch craftsmanship."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 pt-4 border-t border-white/10">
+            <div class="w-10 h-10 rounded-full bg-brand-gold text-brand-navy font-display font-bold flex items-center justify-center">DW</div>
+            <div>
+              <p class="font-display font-bold text-sm text-white">David & Carla Whitaker</p>
+              <p class="text-xs text-slate-400">Midtown Memphis &bull; Roofing, Siding & Addition</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="py-20 md:py-24 bg-white border-b border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-14">
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy tracking-tight">
+          Our Blogs
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <!-- Blog 1 -->
+        <article class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 flex flex-col">
+          <a href="https://incircle-inventory.mn.co/posts/construction-company-in-memphis-tn" target="_blank" rel="noopener noreferrer" class="block overflow-hidden">
+            <img src="https://i.pinimg.com/736x/2a/5b/c3/2a5bc3b7c680caf763d5bc45b7fa6b69.jpg" alt="Why Hiring an Experienced Construction Company Is a Smart Investment?" class="h-52 w-full object-cover hover:scale-105 transition-transform duration-300" />
+          </a>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="text-xs font-semibold text-brand-goldHover uppercase tracking-wider mb-2">Construction Guide</div>
+            <h3 class="font-display text-lg font-bold text-brand-navy mb-2">
+              <a href="https://incircle-inventory.mn.co/posts/construction-company-in-memphis-tn" target="_blank" rel="noopener noreferrer" class="hover:text-brand-goldHover transition">
+                Why Hiring an Experienced Construction Company Is a Smart Investment?
+              </a>
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-5 flex-1">
+              Discover how working with seasoned Memphis builders ensures structural quality, accurate budgeting, and stress-free project management from start to finish.
+            </p>
+            <a href="https://incircle-inventory.mn.co/posts/construction-company-in-memphis-tn" target="_blank" rel="noopener noreferrer" class="text-left text-sm font-bold text-brand-navy hover:text-brand-goldHover transition">
+              Read Full Article &rarr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Blog 2 -->
+        <article class="bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80 flex flex-col">
+          <a href="https://blogville.in.net/view_article.php?id=5414&slug=professional-interior-painting-services-for-beautiful-and-fresh-living-spaces" target="_blank" rel="noopener noreferrer" class="block overflow-hidden">
+            <img src="https://kip-tape.com/wp-content/uploads/Maler_Stukateurbetriebe.jpg" alt="Professional Interior Painting Services for Beautiful and Fresh Living Spaces" class="h-52 w-full object-cover hover:scale-105 transition-transform duration-300" />
+          </a>
+          <div class="p-6 flex-1 flex flex-col">
+            <div class="text-xs font-semibold text-brand-goldHover uppercase tracking-wider mb-2">Interior Painting</div>
+            <h3 class="font-display text-lg font-bold text-brand-navy mb-2">
+              <a href="https://blogville.in.net/view_article.php?id=5414&slug=professional-interior-painting-services-for-beautiful-and-fresh-living-spaces" target="_blank" rel="noopener noreferrer" class="hover:text-brand-goldHover transition">
+                Professional Interior Painting Services for Beautiful and Fresh Living Spaces
+              </a>
+            </h3>
+            <p class="text-slate-600 text-sm leading-relaxed mb-5 flex-1">
+              See how expert surface preparation, clean trim lines, and high-grade finishes refresh every room and add lasting value to your home.
+            </p>
+            <a href="https://blogville.in.net/view_article.php?id=5414&slug=professional-interior-painting-services-for-beautiful-and-fresh-living-spaces" target="_blank" rel="noopener noreferrer" class="text-left text-sm font-bold text-brand-navy hover:text-brand-goldHover transition">
+              Read Full Article &rarr;
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs Section -->
+  <section id="faqs" class="py-20 md:py-24 bg-brand-navy text-white relative overflow-hidden">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="text-center mb-12">
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          Frequently Asked Questions
+        </h2>
+      </div>
+
+      <div class="space-y-4" id="faq-container">
+        <!-- FAQ 1 -->
+        <div class="bg-brand-navyLight rounded-2xl border border-white/10 overflow-hidden">
+          <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center gap-4 font-display font-bold text-white text-base sm:text-lg hover:bg-white/5 transition">
+            <span>Do you offer free estimates for remodeling and repair projects in Memphis?</span>
+            <span class="faq-icon text-brand-gold text-2xl font-normal transition-transform duration-200">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-slate-200 text-sm sm:text-base leading-relaxed border-t border-white/10 pt-3">
+            Yes! DNA Construction LLC provides free, no-obligation consultations and detailed written estimates for projects throughout Memphis and surrounding areas. Call us at <a href="tel:9015701476" class="text-brand-gold font-semibold underline">(901) 570-1476</a> or fill out our contact form to schedule an on-site visit.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bg-brand-navyLight rounded-2xl border border-white/10 overflow-hidden">
+          <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center gap-4 font-display font-bold text-white text-base sm:text-lg hover:bg-white/5 transition">
+            <span>Can you handle both water/fire restoration and the full rebuild afterward?</span>
+            <span class="faq-icon text-brand-gold text-2xl font-normal transition-transform duration-200">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-slate-200 text-sm sm:text-base leading-relaxed border-t border-white/10 pt-3">
+            Absolutely. Because we are a full-service general contractor, we don't just stop after cleanup—we replace damaged framing, drywall, flooring, roofing, siding, and paint so your home is restored from start to finish by one accountable team.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bg-brand-navyLight rounded-2xl border border-white/10 overflow-hidden">
+          <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center gap-4 font-display font-bold text-white text-base sm:text-lg hover:bg-white/5 transition">
+            <span>What are your working hours and where is your office located?</span>
+            <span class="faq-icon text-brand-gold text-2xl font-normal transition-transform duration-200">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-slate-200 text-sm sm:text-base leading-relaxed border-t border-white/10 pt-3">
+            Our office is located at <strong class="text-white">4318 Powell Ave, Memphis, TN 38122</strong>. Our regular business hours are <strong class="text-white">Monday – Friday from 8:00 AM to 5:00 PM</strong>, and <strong class="text-white">Saturday from 9:00 AM to 3:00 PM</strong> (Closed Sunday).
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="bg-brand-navyLight rounded-2xl border border-white/10 overflow-hidden">
+          <button class="faq-toggle w-full px-6 py-5 text-left flex justify-between items-center gap-4 font-display font-bold text-white text-base sm:text-lg hover:bg-white/5 transition">
+            <span>Can I bundle multiple services like roofing, siding, and interior painting together?</span>
+            <span class="faq-icon text-brand-gold text-2xl font-normal transition-transform duration-200">+</span>
+          </button>
+          <div class="faq-content hidden px-6 pb-5 text-slate-200 text-sm sm:text-base leading-relaxed border-t border-white/10 pt-3">
+            Yes. Many of our clients combine exterior upgrades (roofing and siding) or interior renovations (bathroom remodeling, drywall repair, flooring, and painting) into a single coordinated schedule to save time and ensure seamless quality across trades.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Us Section -->
+  <section id="contact" class="py-20 md:py-24 bg-white border-t border-slate-200/80">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Estimate Request Form -->
+      <div class="bg-slate-50 p-8 sm:p-10 rounded-2xl border border-slate-200/90 shadow-sm">
+        <h3 class="font-display text-2xl font-bold text-brand-navy mb-2">Request a Free Estimate</h3>
+        <p class="text-slate-500 text-sm mb-6">Tell us which service you need and we'll get back to you right away.</p>
+
+        <form id="quote-form" class="space-y-5">
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="full-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Full Name *</label>
+              <input type="text" id="full-name" required placeholder="John Doe" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm" />
+            </div>
+            <div>
+              <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Phone Number *</label>
+              <input type="tel" id="phone" required placeholder="(901) 555-0199" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Email Address</label>
+              <input type="email" id="email" placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm" />
+            </div>
+            <div>
+              <label for="service-select" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Service Needed *</label>
+              <select id="service-select" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm">
+                <option value="">Select a Service...</option>
+                <option value="General Contractor">General Contractor</option>
+                <option value="Bathroom">Bathroom Remodeling</option>
+                <option value="Painting">Painting</option>
+                <option value="Siding">Siding</option>
+                <option value="Home Addition">Home Addition</option>
+                <option value="Roofing">Roofing</option>
+                <option value="Flooring">Flooring</option>
+                <option value="Water and Fire Restoration">Water and Fire Restoration</option>
+                <option value="Drywall Repair">Drywall Repair</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="details" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Project Details *</label>
+            <textarea id="details" rows="4" required placeholder="Briefly describe your project, timeline, or property address in Memphis..." class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-brand-navy focus:ring-2 focus:ring-brand-navy/15 outline-none text-sm"></textarea>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-1">
+            <button type="submit" class="flex-1 bg-brand-navy hover:bg-brand-navyLight text-white font-display font-bold py-3.5 px-6 rounded-xl transition shadow-md">
+              Send Estimate Request
+            </button>
+            <a href="https://wa.me/19015701476?text=Hello%20DNA%20Construction%20LLC%2C%20I%20would%20like%20to%20inquire%20about%20a%20project." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebe5d] text-white font-display font-bold py-3.5 px-6 rounded-xl transition">
+              Chat on WhatsApp
+            </a>
+          </div>
+          <p id="form-feedback" class="hidden text-sm font-medium text-emerald-700 bg-emerald-50 border border-emerald-200 px-4 py-3 rounded-xl"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brand-navy text-slate-300 pt-16 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+        <!-- Brand Column -->
+        <div class="lg:col-span-4 space-y-4">
+          <a href="#home" class="flex items-center gap-3">
+            <img
+              src="https://lh5.googleusercontent.com/-R0A1MwHziFI/AAAAAAAAAAI/AAAAAAAAAAA/zoDhfShOMKw/s40-c-k-mo/photo.jpg"
+              alt="DNA Construction LLC Logo"
+              class="h-14 w-14 object-cover rounded-full border border-brand-gold/40 shadow-sm"
+            />
+            <div>
+              <span class="font-display font-extrabold text-xl tracking-tight text-white block leading-none">DNA CONSTRUCTION</span>
+              <span class="text-[11px] font-semibold tracking-[0.2em] text-brand-gold uppercase block mt-1">LLC</span>
+            </div>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Full-service general contracting, remodeling, roofing, siding, flooring, drywall repair, and water & fire restoration serving Memphis, TN.
+          </p>
+          <div class="pt-1">
+            <a href="https://g.page/r/CQBY3vULz4edEBM/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-gold hover:underline">
+              Visit Our Google Business Profile &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="lg:col-span-2">
+          <h3 class="font-display font-bold text-white text-base mb-4">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#home" class="hover:text-brand-gold transition">Home</a></li>
+            <li><a href="#about" class="hover:text-brand-gold transition">About Us</a></li>
+            <li><a href="#services" class="hover:text-brand-gold transition">Services</a></li>
+            <li><a href="#blog" class="hover:text-brand-gold transition">Blog</a></li>
+            <li><a href="#contact" class="hover:text-brand-gold transition">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information & Working Hours -->
+        <div class="lg:col-span-3">
+          <h3 class="font-display font-bold text-white text-base mb-4">Contact Information</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2.5">
+              <span class="text-brand-gold font-bold mt-0.5">&#9679;</span>
+              <span><strong>Address:</strong><br/>4318 Powell Ave, Memphis, TN 38122</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-brand-gold font-bold mt-0.5">&#9679;</span>
+              <span><strong>Phone Number:</strong><br/><a href="tel:9015701476" class="hover:text-brand-gold transition">(901) 570-1476</a></span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-brand-gold font-bold mt-0.5">&#9679;</span>
+              <span><strong>Email Address:</strong><br/><a href="mailto:dnaconstruction20@gmail.com" class="hover:text-brand-gold transition break-all">dnaconstruction20@gmail.com</a></span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-brand-gold font-bold mt-0.5">&#9679;</span>
+              <span><strong>Working Hours:</strong><br/>Mon – Fri: 8:00 AM – 5:00 PM<br/>Saturday: 9:00 AM – 3:00 PM</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Google Map -->
+        <div class="lg:col-span-3">
+          <h3 class="font-display font-bold text-white text-base mb-4">Find Us on Google Map</h3>
+          <div class="rounded-xl overflow-hidden border border-white/15 h-52 bg-slate-800">
+            <iframe
+              title="DNA Construction LLC Location Map - 4318 Powell Ave, Memphis, TN 38122"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d208679.86131348225!2d-89.93626354999999!3d35.190951999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x445590cecc9c28f1%3A0x9d87cf0bf5de5800!2sDNA%20construction%20llc!5e0!3m2!1sen!2s!4v1796164387591!5m2!1sen!2s"
+              class="w-full h-full"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="pt-8 text-center text-xs text-slate-400">
+        <p>&copy; 2026 <a href="https://therankinggeeks.ai/" target="_blank" rel="noopener noreferrer" class="text-brand-gold hover:underline font-semibold">The Ranking Geeks</a>. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Scripts -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.faq-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        const isOpen = !content.classList.contains('hidden');
+
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-icon').forEach(i => i.textContent = '+');
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.textContent = '−';
+        }
+      });
+    });
+
+    // Quote Form Handler (Opens pre-filled mailto & shows confirmation)
+    document.getElementById('quote-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('full-name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const service = document.getElementById('service-select').value;
+      const details = document.getElementById('details').value.trim();
+
+      const subject = encodeURIComponent(`New Estimate Request: ${service} - ${name}`);
+      const body = encodeURIComponent(
+        `Name: ${name}\nPhone: ${phone}\nEmail: ${email || 'Not provided'}\nService Needed: ${service}\n\nProject Details:\n${details}`
+      );
+
+      const feedback = document.getElementById('form-feedback');
+      feedback.textContent = `Thank you, ${name}! Your estimate request for ${service} is ready—opening your email client to send directly to dnaconstruction20@gmail.com, or call us now at (901) 570-1476.`;
+      feedback.classList.remove('hidden');
+
+      window.location.href = `mailto:dnaconstruction20@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
